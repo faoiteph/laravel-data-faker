@@ -1,0 +1,36 @@
+{
+    "name": "exygnus/laravel-datafaker",
+    "description": "Create fake customers, categories and products in EXygnus.",
+    "keywords": [
+        "bagisto",
+        "fake products",
+        "fake customers",
+        "fake categories"
+    ],
+    "homepage": "https://github.com/faoiteph/laravel-data-faker",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "EXygnus Data Faker",
+            "email": "support@exygnus.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "DeFaoite\\Faker\\": "src"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DeFaoite\\Faker\\Providers\\FakerServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
